@@ -2,9 +2,10 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ### About
--  **Working :** React Native | React | Vite | Expo | EAS
--  **Learning :** Rust | Kotlin (Android)
+-  **Working :** React Native | React | Vite | Expo | EAS | Next.js
+-  **Learning :** Rust | Kotlin | C#
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wwwjsw&langs_count=10)
+
+[![Wwwjsw StackOverflow](https://stackoverflow-badge.onrender.com/api/StackOverflowBadge/4346193)](https://stackoverflow.com/users/4346193/wwwjsw)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
