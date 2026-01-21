@@ -8,4 +8,8 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [![Wwwjsw StackOverflow](https://stackoverflow-badge.onrender.com/api/StackOverflowBadge/4346193)](https://stackoverflow.com/users/4346193/wwwjsw)
+
+
+[![Wwwjsw's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wwwjsw&theme=blue-green&hide=html,css&langs_count=6&layout=donut-vertical)](https://github.com/wwwjsw/github-readme-stats)
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
